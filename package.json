@@ -37,9 +37,11 @@
     "vite": "^8.0.12"
   },
   "build": {
-    "appId": "com.planner.dashboard", "productName": "FocusGrid",
-    "asar": false, "directories": {
-      "output": "C:/temp/Planner-Dashboard-dist"
+    "appId": "com.plannerpro.app",
+    "productName": "FocusGrid",
+    "asar": false,
+    "directories": {
+      "output": "C:/temp/Planner-Dashboard-dist-v2"
     },
     "files": [
       "dist/**/*",
